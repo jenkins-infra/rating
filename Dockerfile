@@ -1,4 +1,4 @@
-FROM php:8.6.0-apache
+FROM php:8.6.1-apache
 
 ## Always use latest libpq-dev version
 # hadolint ignore=DL3008
